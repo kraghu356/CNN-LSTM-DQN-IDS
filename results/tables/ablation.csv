@@ -1,0 +1,6 @@
+variant,accuracy,r2l_recall,u2r_recall
+CNN only,87.4,0.19,0.12
+LSTM only,88.6,0.24,0.18
+CNN-LSTM (no RL),92.8,0.35,0.21
+CNN-LSTM + weighted CE,93.1,0.41,0.29
+CNN-LSTM-DQN (ours),92.1,0.567,0.440
